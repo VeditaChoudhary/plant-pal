@@ -3,7 +3,9 @@
 **A smart plant monitor: sensor modules in the pot and on the shelf, a mobile app with live readings, and text-message alerts when a plant needs care.**
 
 🏆 NJIT Hardware Hackathon 2025 · DragonHacks 2025 (hardware track) · Best Undergraduate Research, Drexel
-
+| Weather station and probe | Probe in a pot |
+|---|---|
+| ![Plant Pal weather station ...](docs/images/weather-station-and-probe.jpg) | ![Plant Pal probe in a houseplant pot ...](docs/images/probe-in-pot.jpg) |
 📄 [Project poster (PDF)](docs/Plant-Pal-poster.pdf)
 
 ## How it works

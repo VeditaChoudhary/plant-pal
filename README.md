@@ -4,10 +4,6 @@
 
 🏆 NJIT Hardware Hackathon 2025 · DragonHacks 2025 (hardware track) · Best Undergraduate Research, Drexel
 
-| Weather station and probe | Probe in a pot |
-|---|---|
-| ![Plant Pal weather station with round display next to a soil probe with a red status LED](docs/images/weather-station-and-probe.jpg) | ![Plant Pal probe in a houseplant pot, its status LED glowing green](docs/images/probe-in-pot.jpg) |
-
 📄 [Project poster (PDF)](docs/Plant-Pal-poster.pdf)
 
 ## How it works
